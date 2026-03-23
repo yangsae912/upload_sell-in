@@ -12,7 +12,7 @@ EXCEL_PATH = r"C:\Users\User\Desktop\오프라인 운영\vscode\upload_pgadmin\s
 WINK_CHANNEL = "WiNC_오프라인_KR"
 HAPA_CHANNEL = "가맹점_오프라인_hapakr"
 
-DB_HOST = os.getenv("PGHOST", "43.203.255.102")
+DB_HOST = os.getenv("PGHOST", "")
 DB_PORT = int(os.getenv("PGPORT", "5432"))
 DB_NAME = os.getenv("PGDATABASE", "pos")
 DB_USER = os.getenv("PGUSER", "postgres")
